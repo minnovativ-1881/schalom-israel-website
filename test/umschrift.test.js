@@ -337,11 +337,12 @@ test('jedes Beispiel im Seitentext stimmt mit der Ausgabe ueberein', () => {
   // Wer eine Regel aendert und dabei eines dieser Beispiele verschiebt,
   // muss auch den Text auf index.html anpassen. Deshalb stehen sie hier.
   const imText = [
-    ['Peter', 'de', 'פטר'],
+    ['Werner', 'de', 'ורנר'],
+    ['Jürgen', 'de', 'יורגן'],
     ['Bernd', 'de', 'ברנד'],
     ['Ursula', 'de', 'אורסולה'],
     ['Ida', 'de', 'אידה'],
-    ['Sabine', 'de', 'סבינה'],
+    ['Monika', 'de', 'מוניקה'],
     ['Anna', 'de', 'אנה'],
     ['Christian', 'de', 'כריסטיאן'],
     ['Michael', 'de', 'מיכאל'],

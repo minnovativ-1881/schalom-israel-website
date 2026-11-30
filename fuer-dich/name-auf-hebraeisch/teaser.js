@@ -69,8 +69,8 @@
         ' autocomplete="given-name" aria-label="Dein Vorname" placeholder="Dein Vorname">' +
         '<button class="nt-knopf" type="submit">Zeig mir</button>' +
         '</form>' +
-        '<p class="nt-beispiel">Zum Beispiel Peter: <span class="nt-heb" lang="he">פטר</span>' +
-        ' &middot; Sabine: <span class="nt-heb" lang="he">סבינה</span></p>' +
+        '<p class="nt-beispiel">Zum Beispiel Jürgen: <span class="nt-heb" lang="he">יורגן</span>' +
+        ' &middot; Monika: <span class="nt-heb" lang="he">מוניקה</span></p>' +
         '</div>';
 
       const form = this.querySelector('form');

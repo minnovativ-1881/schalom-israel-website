@@ -28,7 +28,7 @@ Für gedruckte Produkte ist das keine Geschmacksfrage. Wer eine Tasse mit seinem
 
 ### R1. Kurze Vokale werden nicht geschrieben
 
-Peter ist פטר, nicht פאטאר. Geschrieben werden nur langes o und u mit Waw sowie i und die Doppellaute mit Jud.
+Werner ist ורנר, nicht וארנאר. Geschrieben werden nur langes o und u mit Waw sowie i und die Doppellaute mit Jud.
 
 ### R1b. Ein a in der letzten Silbe vor einem Zischlaut bleibt sichtbar
 
@@ -46,7 +46,7 @@ Timon wird טימון, Bruno wird ברונו, Lina wird לינה. Die Doppellaut
 
 ### R4. A und E am Wortende werden mit He geschrieben
 
-Sabine wird סבינה, Anna wird אנה, Greta wird גרטה.
+Monika wird מוניקה, Anna wird אנה, Greta wird גרטה.
 
 ### R5. Zwei Vokale werden durch ein Alef getrennt
 
