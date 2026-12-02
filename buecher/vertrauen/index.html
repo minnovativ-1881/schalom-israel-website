@@ -21,8 +21,18 @@
     .ww-merksatz p, .ww-fuerheute p { margin: 0; }
     .ww-merksatz p:not(.ww-merksatz-label) { font-family: 'Playfair Display', Georgia, serif; font-size: 1.15rem; line-height: 1.45; }
     .ww-merksatz-label { font-size: .72rem !important; letter-spacing: .16em; text-transform: uppercase; color: #b08d3e; margin-bottom: .35rem !important; font-weight: 600; }
-    .ww-kapitel { list-style: none; padding: 0; margin: 1.6rem 0 0; display: grid; gap: .55rem; }
-    .ww-kapitel li { padding: .7rem 1rem; background: #fff; border: 1px solid rgba(20,35,60,.08); border-radius: 6px; }
+    @media (max-width: 880px) { .bk-hero-lead { margin-left: auto; margin-right: auto; } }
+    .ww-zentriert { text-align: center; }
+    .ww-zentriert .bk-section-lead { margin-left: auto; margin-right: auto; }
+    .ww-inhalt { text-align: left; max-width: 660px; margin: 1.8rem auto 0; padding: 1.4rem 1.8rem 1.2rem; background: #fffdf8; border: 1px solid rgba(176,141,62,.35); border-radius: 10px; box-shadow: 0 10px 30px rgba(20,35,60,.07); }
+    .ww-inhalt ol { list-style: none; margin: 0; padding: 0; }
+    @media (min-width: 760px) { .ww-inhalt ol.ww-haupt { column-count: 2; column-gap: 2.6rem; } }
+    .ww-inhalt li { display: flex; align-items: baseline; gap: .75rem; padding: .42rem 0; border-bottom: 1px dotted rgba(176,141,62,.45); break-inside: avoid; font-size: .95rem; line-height: 1.35; color: #14233c; }
+    .ww-inhalt .ww-nr { flex: 0 0 1.5rem; text-align: right; font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 600; color: #b08d3e; }
+    .ww-inhalt ol.ww-rahmen li { border-bottom: 0; padding: .25rem 0; font-size: .9rem; color: #5a6475; }
+    .ww-inhalt ol.ww-rahmen { margin-top: .9rem; padding-top: .7rem; border-top: 1px solid rgba(176,141,62,.35); display: flex; flex-wrap: wrap; gap: 0 1.6rem; justify-content: center; }
+    .ww-inhalt ol.ww-rahmen:first-child { margin: 0 0 .7rem; padding: 0 0 .7rem; border-top: 0; border-bottom: 1px solid rgba(176,141,62,.35); }
+    .ww-inhalt .ww-label { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: #b08d3e; font-weight: 600; }
     .ww-liste { margin: 1rem 0 0; padding-left: 1.2rem; }
     .ww-liste li { margin: .4rem 0; }
     .ww-reihe { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; margin-top: 1.8rem; }
@@ -118,26 +128,32 @@
 
   <!-- ===== INHALT ===== -->
   <section class="bk-section">
-    <div class="container container--narrow">
+    <div class="container container--narrow ww-zentriert">
       <p class="bk-eyebrow">Inhalt</p>
       <h2 class="bk-h2">Die Kapitel</h2>
-      <p class="bk-section-lead">Jedes Kapitel beginnt mit einer Szene von heute, schaut in die Bibel und hört auf die Weisheit jüdischer Gelehrter. Am Ende stehen ein Satz für den Kühlschrank und eine kleine Übung für den Tag.</p>
-      <ol class="ww-kapitel">
-        <li>Einleitung: Zwei Pflanzen in derselben Hitze</li>
-        <li>1. Zweige im Kopf</li>
-        <li>2. Was Vertrauen ist und was nicht</li>
-        <li>3. Brot für heute</li>
-        <li>4. Beten und Wache halten</li>
-        <li>5. Still sein und losgehen</li>
-        <li>6. Wenn der Bach austrocknet</li>
-        <li>7. Nachts um drei</li>
-        <li>8. Worauf ich baue</li>
-        <li>9. Und wenn nicht</li>
-        <li>10. Mehr sind mit uns</li>
-        <li>11. Eine schmale Brücke</li>
-        <li>Schluss: Wälze deinen Weg</li>
-        <li>30 Tage Vertrauen</li>
-      </ol>
+      <p class="bk-section-lead">Jedes Kapitel beginnt mit einer Szene von heute und endet mit einem Satz für den Kühlschrank und einer kleinen Übung für den Tag.</p>
+      <div class="ww-inhalt">
+        <ol class="ww-rahmen">
+          <li><span class="ww-label">Einleitung</span><span>Zwei Pflanzen in derselben Hitze</span></li>
+        </ol>
+        <ol class="ww-haupt">
+          <li><span class="ww-nr">1</span><span>Zweige im Kopf</span></li>
+          <li><span class="ww-nr">2</span><span>Was Vertrauen ist und was nicht</span></li>
+          <li><span class="ww-nr">3</span><span>Brot für heute</span></li>
+          <li><span class="ww-nr">4</span><span>Beten und Wache halten</span></li>
+          <li><span class="ww-nr">5</span><span>Still sein und losgehen</span></li>
+          <li><span class="ww-nr">6</span><span>Wenn der Bach austrocknet</span></li>
+          <li><span class="ww-nr">7</span><span>Nachts um drei</span></li>
+          <li><span class="ww-nr">8</span><span>Worauf ich baue</span></li>
+          <li><span class="ww-nr">9</span><span>Und wenn nicht</span></li>
+          <li><span class="ww-nr">10</span><span>Mehr sind mit uns</span></li>
+          <li><span class="ww-nr">11</span><span>Eine schmale Brücke</span></li>
+        </ol>
+        <ol class="ww-rahmen">
+          <li><span class="ww-label">Schluss</span><span>Wälze deinen Weg</span></li>
+          <li><span class="ww-label">Zum Mitmachen</span><span>30 Tage Vertrauen</span></li>
+        </ol>
+      </div>
     </div>
   </section>
 
