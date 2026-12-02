@@ -793,6 +793,37 @@ sup.fn {
   margin-bottom: 0.3rem;
 }
 
+.an-statt {
+  font-size: 0.62em;
+  color: rgba(212,207,196,0.6);
+  text-decoration: line-through;
+  text-decoration-color: #d98b7a;
+  text-decoration-thickness: 2px;
+  margin-right: 0.35rem;
+  font-weight: 400;
+}
+.an-startpreis {
+  font-size: 0.82rem;
+  color: var(--gold-light);
+  margin: -0.4rem 0 1rem;
+  letter-spacing: 0.02em;
+}
+
+.an-stapel { position: relative; height: 430px; max-width: 420px; margin: 0 auto; width: 100%; }
+.an-stapel img {
+  position: absolute; top: 20px; width: 230px; height: auto;
+  border-radius: 3px;
+  box-shadow: 0 16px 36px rgba(13,30,53,0.28);
+}
+.an-stapel img:nth-child(1) { left: 0; transform: rotate(-8deg); }
+.an-stapel img:nth-child(2) { left: 50%; margin-left: -115px; top: 0; z-index: 2; }
+.an-stapel img:nth-child(3) { right: 0; transform: rotate(8deg); }
+.an-tipp {
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--gold);
+  background: rgba(200,169,98,0.12);
+}
+
 @media (max-width: 880px) {
   .an-personen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .an-split { grid-template-columns: 1fr; gap: 2rem; }
@@ -800,6 +831,9 @@ sup.fn {
 }
 @media (max-width: 540px) {
   .an-personen { grid-template-columns: 1fr; }
+  .an-stapel { height: 300px; max-width: 300px; }
+  .an-stapel img { width: 160px; }
+  .an-stapel img:nth-child(2) { margin-left: -80px; }
   .anatot-page .bk-hero-title { font-size: 2.4rem; }
   .an-termin { font-size: 1.05rem; }
 }

@@ -78,6 +78,9 @@
     Alle Stellen, die dann einen Link bekommen, sind mit "AMAZON-PLATZHALTER" markiert
     (Kopf, drei Formatkarten, Schluss). Dort jeweils den Platzhalter durch den fertigen
     Link ersetzen und im JSON-LD "PreOrder" auf "InStock" stellen.
+    STARTPREIS: Ab Di 15.12.2026 gelten 19,99 / 9,99 / 29,99 EUR. Dann Rabatt-Kasten,
+    durchgestrichene Preise, "Startpreis bis ..."-Zeilen und den Satz im Verschenken-Tipp
+    entfernen und die Preise im JSON-LD anpassen.
   -->
 
   <!-- ===== HERO ===== -->
@@ -222,6 +225,27 @@
     </div>
   </section>
 
+  <!-- ===== VERSCHENKEN ===== -->
+  <section class="bk-section bk-section-cream" id="verschenken">
+    <div class="container">
+      <div class="an-split">
+        <div class="an-stapel" aria-hidden="true">
+          <img src="cover.jpg" alt="" width="800" height="1200" loading="lazy">
+          <img src="cover.jpg" alt="" width="800" height="1200" loading="lazy">
+          <img src="cover.jpg" alt="" width="800" height="1200" loading="lazy">
+        </div>
+        <div class="an-split-text">
+          <p class="bk-eyebrow bk-eyebrow-dark">Zum Verschenken</p>
+          <h2 class="bk-h2-dark">Ein Buch, das man weitergibt</h2>
+          <p>Dieser Roman erzählt davon, was eine Familie weitergibt: Geschichten, Namen und ein paar Worte, die man nicht vergessen darf. Genau so ein Geschenk ist er auch.</p>
+          <p>Für die Eltern, die dir als Kind von früher erzählt haben. Für die Freundin, mit der du über die Bibel redest. Für den Lesekreis, die Bibelgruppe oder die Kinder, die gerade anfangen, große Fragen zu stellen.</p>
+          <p class="an-tipp"><strong>Mein Tipp:</strong> Bestell gleich zwei oder drei. Eins für dich und die anderen für Menschen, denen du etwas erzählen willst. Bis Montag, 14.&nbsp;Dezember gilt noch der Startpreis.</p>
+          <p><a href="#kaufen" class="bk-btn bk-btn-primary" data-umami-event="anatot-verschenken-formate">Zu den Formaten</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== KAUFEN ===== -->
   <section class="bk-section bk-section-buy" id="kaufen">
     <div class="container">
@@ -232,7 +256,7 @@
       <!-- STARTRABATT: nach Montag, 14.12.2026 diesen Block entfernen -->
       <div class="an-rabatt">
         <p class="an-rabatt-titel">Startrabatt zum Erscheinen</p>
-        <p>Zum Start gibt es das Buch günstiger. Der Rabatt gilt nur bis Montag, 14.&nbsp;Dezember.</p>
+        <p>Bis Montag, 14.&nbsp;Dezember bekommst du alle drei Ausgaben zum Startpreis. Ab Dienstag kosten sie wieder den vollen Preis.</p>
       </div>
 
       <div class="bk-buy-grid">
@@ -241,7 +265,8 @@
           <h3>Taschenbuch</h3>
           <p class="bk-buy-format">Softcover · 478 Seiten · Cremepapier</p>
           <p class="bk-buy-desc">Handlich und leicht. Gut für lange Abende, für unterwegs und für die Tasche.</p>
-          <p class="bk-buy-price">16,99 €</p>
+          <p class="bk-buy-price"><s class="an-statt" aria-label="statt 19,99 Euro">19,99 €</s> 16,99 €</p>
+          <p class="an-startpreis">Startpreis bis Mo, 14.&nbsp;Dezember</p>
           <!-- AMAZON-PLATZHALTER Taschenbuch -->
           <span class="bk-btn bk-btn-bald bk-btn-block">Ab 10. Dezember bei Amazon</span>
         </div>
@@ -251,7 +276,8 @@
           <h3>Gebundene Ausgabe</h3>
           <p class="bk-buy-format">Hardcover · 478 Seiten · Cremepapier</p>
           <p class="bk-buy-desc">Fester Einband, schön im Regal und das richtige Buch, wenn du es jemandem schenken willst.</p>
-          <p class="bk-buy-price">24,99 €</p>
+          <p class="bk-buy-price"><s class="an-statt" aria-label="statt 29,99 Euro">29,99 €</s> 24,99 €</p>
+          <p class="an-startpreis">Startpreis bis Mo, 14.&nbsp;Dezember</p>
           <!-- AMAZON-PLATZHALTER gebundene Ausgabe -->
           <span class="bk-btn bk-btn-bald bk-btn-block">Ab 10. Dezember bei Amazon</span>
         </div>
@@ -260,7 +286,8 @@
           <h3>eBook</h3>
           <p class="bk-buy-format">Kindle · sofort lesbar</p>
           <p class="bk-buy-desc">Sofort bei dir, auf dem Kindle oder mit der kostenlosen Kindle-App auf Handy, Tablet und Laptop.</p>
-          <p class="bk-buy-price">5,99 €</p>
+          <p class="bk-buy-price"><s class="an-statt" aria-label="statt 9,99 Euro">9,99 €</s> 5,99 €</p>
+          <p class="an-startpreis">Startpreis bis Mo, 14.&nbsp;Dezember</p>
           <!-- AMAZON-PLATZHALTER eBook -->
           <span class="bk-btn bk-btn-bald bk-btn-block">Ab 10. Dezember bei Amazon</span>
         </div>
