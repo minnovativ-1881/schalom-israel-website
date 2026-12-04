@@ -68,7 +68,7 @@
     .ws-abschnitt + .ws-abschnitt { border-top: 1px solid rgba(28,42,61,.08); }
     .ws-h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(1.7rem, 3.2vw, 2.2rem); color: var(--tinte); line-height: 1.2; margin-bottom: .4rem; }
     .ws-unter { color: var(--tinte-2); font-size: 1rem; margin-bottom: 1.6rem; }
-    .ws-eyebrow-hell, .ws-text p.ws-eyebrow-hell, .ws-kasten p.ws-eyebrow-hell { font: 500 .74rem/1.4 'Inter', sans-serif; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-dunkel); margin-bottom: .5rem; }
+    .ws-eyebrow-hell, .ws-text p.ws-eyebrow-hell { font: 500 .74rem/1.4 'Inter', sans-serif; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-dunkel); margin-bottom: .5rem; }
 
     /* Inhalt + Clip */
     .ws-zwei { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 56px; align-items: start; }
@@ -78,12 +78,6 @@
     .ws-handy { background: #0d1e35; border-radius: 28px; padding: 10px; box-shadow: 0 18px 50px rgba(13,30,53,.28); }
     .ws-handy video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 20px; background: #0d1e35; }
     .ws-clip-unter { text-align: center; font-size: .86rem; color: var(--tinte-2); margin-top: .8rem; line-height: 1.5; }
-
-    .ws-tage { list-style: none; margin-top: 1.8rem; border-top: 1px solid rgba(28,42,61,.12); }
-    .ws-tage li { display: grid; grid-template-columns: 110px 1fr auto; gap: 12px; align-items: baseline; padding: .7rem 0; border-bottom: 1px solid rgba(28,42,61,.12); }
-    .ws-tage .tag { font: 500 .78rem 'Inter', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-dunkel); }
-    .ws-tage .was { color: var(--tinte); font-size: .98rem; line-height: 1.45; }
-    .ws-tage a { color: var(--tinte); font-size: .9rem; white-space: nowrap; text-decoration: underline; text-decoration-color: rgba(138,106,40,.5); text-underline-offset: 3px; }
 
     /* Fragen */
     .ws-fragen-feld { background: var(--navy); color: var(--cream); border-radius: 18px; padding: 2.6rem; }
@@ -116,15 +110,20 @@
     .ws-karte .marke { font: 500 .7rem 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-dunkel); }
     .ws-karte h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 1.15rem; line-height: 1.3; margin-top: .35rem; }
 
-    .ws-entdeckt { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-    .ws-kasten { background: var(--sand-2); border-radius: 16px; padding: 2rem; }
-    .ws-kasten .he { font-family: 'Keter YG', 'SBL Hebrew', 'Frank Ruehl CLM', 'Times New Roman', serif; direction: rtl; font-size: 2.6rem; color: var(--gold-dunkel); line-height: 1.2; margin: .4rem 0 .2rem; }
-    .ws-kasten h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 1.45rem; line-height: 1.25; margin-bottom: .6rem; }
-    .ws-kasten p { font-size: 1rem; line-height: 1.75; color: var(--tinte); }
-    .ws-kasten .quelle { font-size: .82rem; color: var(--tinte-2); margin-top: .6rem; }
-    .ws-buchstaben { display: flex; gap: 8px; flex-wrap: wrap; margin: .8rem 0 .4rem; }
-    .ws-buchstaben span { background: #fff; border-radius: 10px; padding: .4rem .7rem; font-size: .9rem; }
-    .ws-buchstaben b { font-family: 'Keter YG', 'Frank Ruehl CLM', serif; font-size: 1.4rem; color: var(--gold-dunkel); margin-left: .35rem; }
+    /* Newsletter */
+    .ws-post { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; background: var(--navy); color: var(--cream); border-radius: 18px; padding: 2.8rem; position: relative; overflow: hidden; }
+    .ws-post::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 55% 80% at 10% 20%, rgba(200,169,98,.16), transparent 70%); pointer-events: none; }
+    .ws-post > * { position: relative; }
+    .ws-post .ws-h2 { color: var(--cream); margin: .5rem 0 .8rem; }
+    .ws-post-text p:not(.ws-eyebrow) { color: var(--text); font-size: 1.05rem; line-height: 1.7; }
+    .ws-post-he { font-family: 'Keter YG', 'SBL Hebrew', 'Frank Ruehl CLM', 'Times New Roman', serif; font-size: 2.2rem; color: var(--gold); opacity: .55; margin-top: 1.2rem; text-align: left; }
+    .ws-post-form { background: rgba(255,255,255,.05); border: 1px solid rgba(200,169,98,.3); border-radius: 14px; padding: 1.6rem; }
+    .ws-post-form form { display: grid; gap: 14px; }
+    .ws-post-feld { display: grid; gap: 6px; font: 500 .74rem 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+    .ws-post-feld input { font: 400 1rem 'Inter', sans-serif; letter-spacing: 0; text-transform: none; color: var(--tinte); background: var(--cream); border: 1px solid rgba(200,169,98,.5); border-radius: 10px; padding: .8rem 1rem; width: 100%; }
+    .ws-post-feld input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+    .ws-post-knopf { width: 100%; margin-top: 4px; }
+    .ws-post-knopf:hover { background: var(--gold-light); }
 
     .ws-buch { display: grid; grid-template-columns: 200px 1fr; gap: 36px; align-items: center; background: var(--navy); color: var(--cream); border-radius: 18px; padding: 2.4rem; }
     .ws-buch img { width: 100%; border-radius: 6px; box-shadow: 0 12px 30px rgba(0,0,0,.35); }
@@ -144,8 +143,8 @@
       .ws-zwei { grid-template-columns: 1fr; gap: 36px; }
       .ws-clip { position: static; max-width: 340px; margin: 0 auto; order: -1; }
       .ws-raster { grid-template-columns: 1fr; }
-      .ws-entdeckt { grid-template-columns: 1fr; }
       .ws-buch { grid-template-columns: 1fr; text-align: center; }
+      .ws-post { grid-template-columns: 1fr; gap: 28px; }
       .ws-buch img { max-width: 180px; margin: 0 auto; }
     }
     @media (max-width: 560px) {
@@ -155,10 +154,9 @@
       .ws-fragen-feld { padding: 1.6rem 1.1rem; border-radius: 14px; }
       .ws-frage { flex-direction: column; align-items: flex-start; }
       .ws-eigene-zeile { grid-template-columns: 1fr; }
-      .ws-tage li { grid-template-columns: 1fr auto; }
-      .ws-tage .tag { grid-column: 1 / -1; }
-      .ws-kasten { padding: 1.4rem; }
       .ws-buch { padding: 1.6rem 1.2rem; }
+      .ws-post { padding: 1.8rem 1.2rem; border-radius: 14px; }
+      .ws-post-form { padding: 1.2rem; }
     }
   </style>
 </head>
@@ -193,16 +191,6 @@
           <p>Als der Vater ihn zu den Brüdern schickt, sehen sie ihn schon von ferne kommen. Sie werfen ihn in eine leere Grube und verkaufen ihn für <strong>zwanzig Silberstücke</strong> an eine Karawane nach Ägypten. Jakob bekommt nur das Gewand zurück und lässt sich nicht trösten.</p>
           <p>Mitten in der Geschichte steht ein ganzes Kapitel über Juda und Tamar. Am Ende sagt Juda einen Satz, der ihn verändert: <strong>„Sie ist gerechter als ich.“</strong></p>
           <p>In Ägypten kommt Josef in das Haus Potifars, und es heißt: Der Ewige war mit Josef. Falsch beschuldigt landet er im Gefängnis und deutet dort die Träume zweier Hofbeamter. Alles trifft ein. Doch der Mundschenk vergisst ihn.</p>
-
-          <ul class="ws-tage" aria-label="Die sieben Tagesabschnitte">
-            <li><span class="tag">Sonntag</span><span class="was">Josefs Gewand und Träume</span><a href="/tora/bereschit/37/#v37-1">37,1–11</a></li>
-            <li><span class="tag">Montag</span><span class="was">Auf dem Weg zu den Brüdern</span><a href="/tora/bereschit/37/#v37-12">37,12–22</a></li>
-            <li><span class="tag">Dienstag</span><span class="was">Grube, Karawane, Trauer</span><a href="/tora/bereschit/37/#v37-23">37,23–36</a></li>
-            <li><span class="tag">Mittwoch</span><span class="was">Juda und Tamar</span><a href="/tora/bereschit/38/#v38-1">38,1–30</a></li>
-            <li><span class="tag">Donnerstag</span><span class="was">Im Haus Potifars</span><a href="/tora/bereschit/39/#v39-1">39,1–6</a></li>
-            <li><span class="tag">Freitag</span><span class="was">Versuchung und Gefängnis</span><a href="/tora/bereschit/39/#v39-7">39,7–23</a></li>
-            <li><span class="tag">Schabbat</span><span class="was">Die Träume der Hofbeamten</span><a href="/tora/bereschit/40/#v40-1">40,1–23</a></li>
-          </ul>
         </div>
 
         <aside class="ws-clip" aria-label="Die Wochenlesung in 60 Sekunden">
@@ -236,32 +224,6 @@
             <p class="ws-hinweis">Deine Frage geht über den Formulardienst Formspree an uns und erscheint erst nach Durchsicht hier auf der Seite. Mehr in der <a href="/datenschutzerklaerung">Datenschutzerklärung</a>.</p>
             <p class="ws-antwort" id="ws-antwort" role="status"></p>
           </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- Entdeckt + Vers -->
-    <section class="ws-abschnitt">
-      <div class="ws">
-        <p class="ws-eyebrow-hell">Diese Woche entdeckt</p>
-        <h2 class="ws-h2" style="margin-bottom:1.4rem">Zwei Gedanken zum Mitnehmen</h2>
-        <div class="ws-entdeckt">
-          <div class="ws-kasten">
-            <p class="ws-eyebrow-hell">Entdeckt im Hebräischen</p>
-            <div class="he" lang="he">כְּתֹנֶת פַּסִּים</div>
-            <h3>Was war auf Josefs Gewand?</h3>
-            <p>Bunt, gestreift, lang? Raschi sagt schlicht: ein Gewand aus feiner Wolle. Und die Weisen lesen in פַּסִּים die Anfangsbuchstaben aller, an die Josef verkauft wurde:</p>
-            <div class="ws-buchstaben"><span>Potifar<b>פ</b></span><span>Händler<b>ס</b></span><span>Ischmaeliter<b>י</b></span><span>Midianiter<b>מ</b></span></div>
-            <p>Im Geschenk des Vaters steckte schon der Weg.</p>
-            <p class="quelle">nach Raschi zu 1. Mose 37,3</p>
-          </div>
-          <div class="ws-kasten">
-            <p class="ws-eyebrow-hell">Ein Vers für die Woche</p>
-            <div class="he" lang="he">וַיְהִי ה׳ אֶת־יוֹסֵף וַיֵּט אֵלָיו חָסֶד</div>
-            <h3>„Der Ewige aber war mit Josef und wandte ihm Güte zu.“</h3>
-            <p>Das steht nicht da, als Josef Erfolg hat. Es steht da, als er unschuldig im Gefängnis sitzt. Vielleicht bist du gerade an einem Ort, an dem du nie sein wolltest. Auch dort gilt dieser Satz.</p>
-            <p class="quelle"><a href="/tora/bereschit/39/#v39-21" style="color:inherit">1. Mose 39,21</a></p>
-          </div>
         </div>
       </div>
     </section>
@@ -321,19 +283,23 @@
 
     <!-- Newsletter -->
     <section class="ws-abschnitt">
-      <div class="ws" style="max-width:760px">
-        <div class="optin-callout">
-          <p class="optin-label">Jede Woche aus Israel</p>
-          <p class="optin-title">Bekomme die Wochenlesung und Impulse aus der Tora direkt in dein Postfach.</p>
-          <div id="form-342962-wrapper">
-            <form id="ktv2-form-342962" class="optin-form" accept-charset="UTF-8" method="post" action="https://app.klicktipp.com/api/subscriber/signin.html">
-              <input type="hidden" name="apikey" value="7yxwzqxbxz8z13e5">
-              <input type="text" name="fields[fieldFirstName]" class="optin-input" placeholder="Dein Vorname">
-              <input type="text" name="email" class="optin-input" placeholder="Deine E-Mail-Adresse">
-              <button type="submit" class="btn btn--gold">Ja, ich möchte den Newsletter erhalten</button>
-            </form>
+      <div class="ws">
+        <div class="ws-post">
+          <div class="ws-post-text">
+            <p class="ws-eyebrow">Jede Woche aus Israel</p>
+            <h2 class="ws-h2">Die Wochenlesung in deinem Postfach</h2>
+            <p>Bekomme die Wochenlesung und Impulse aus der Tora direkt in dein Postfach. Kurz, persönlich und mit einem Gruß aus Israel.</p>
+            <div class="ws-post-he" lang="he" dir="rtl" aria-hidden="true">שַׁבָּת שָׁלוֹם</div>
           </div>
-          <p class="optin-disclaimer">Kein Spam. Abbestellen jederzeit möglich.</p>
+          <div id="form-342962-wrapper" class="ws-post-form">
+            <form id="ktv2-form-342962" accept-charset="UTF-8" method="post" action="https://app.klicktipp.com/api/subscriber/signin.html">
+              <input type="hidden" name="apikey" value="7yxwzqxbxz8z13e5">
+              <label class="ws-post-feld">Vorname<input type="text" name="fields[fieldFirstName]" autocomplete="given-name" placeholder="Dein Vorname"></label>
+              <label class="ws-post-feld">E-Mail-Adresse<input type="email" name="email" required autocomplete="email" placeholder="name@beispiel.de"></label>
+              <button type="submit" class="ws-senden ws-post-knopf" data-umami-event="wochenseite-newsletter">Ja, ich möchte den Newsletter</button>
+            </form>
+            <p class="ws-hinweis">Kein Spam. Abbestellen jederzeit mit einem Klick. Mehr in der <a href="/datenschutzerklaerung">Datenschutzerklärung</a>.</p>
+          </div>
         </div>
         <div class="ws-weiter" style="margin-top:2.4rem">
           <span>Vorige Woche: Wajischlach</span>
