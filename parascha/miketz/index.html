@@ -101,6 +101,11 @@
     .ws-hinweis a { color: var(--text-muted); }
     .ws-antwort { margin-top: .9rem; font-size: .98rem; color: var(--gold-light); min-height: 1.4em; }
 
+    .ws-letzte { padding: 0 0 1rem; }
+    .ws-abschnitt.ws-letzte + .ws-abschnitt { border-top: none; }
+    .ws-letzte-feld { background: var(--sand-2); border-radius: 14px; padding: 1.3rem 1.6rem; }
+    .ws-letzte-feld ul { list-style: none; display: grid; gap: .45rem; }
+    .ws-letzte-feld a { color: var(--tinte); font-size: 1rem; line-height: 1.5; text-decoration: underline; text-decoration-color: rgba(138,106,40,.5); text-underline-offset: 3px; }
     /* Karten */
     .ws-raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
     .ws-karte { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 18px rgba(28,42,61,.08); display: flex; flex-direction: column; text-decoration: none; color: var(--tinte); transition: transform .2s, box-shadow .2s; }
@@ -202,6 +207,20 @@
           </div>
           <p class="ws-clip-unter">Kurz erzählt, mit Ton. Jeden Donnerstag eine neue Wochenlesung.</p>
         </aside>
+      </div>
+    </section>
+
+    <!-- Letzte Woche gefragt -->
+    <section class="ws-abschnitt ws-letzte" aria-label="Letzte Woche gefragt">
+      <div class="ws">
+        <div class="ws-letzte-feld">
+          <p class="ws-eyebrow-hell">Letzte Woche gefragt, jetzt beantwortet</p>
+          <ul>
+            <li><a href="/parascha/wajeschew/#antwort-1" data-umami-event="wochenseite-letzte-antwort">Warum steht mitten in Josefs Geschichte das Kapitel über Juda und Tamar?</a></li>
+            <li><a href="/parascha/wajeschew/#antwort-2" data-umami-event="wochenseite-letzte-antwort">Warum schickt Josef nie eine Nachricht an seinen Vater?</a></li>
+            <li><a href="/parascha/wajeschew/#antworten" data-umami-event="wochenseite-letzte-antwort">Alle Antworten zu Wajeschew</a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
