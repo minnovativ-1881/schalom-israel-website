@@ -840,8 +840,11 @@ sup.fn {
 }
 
 /* Erste Stimmen */
-.an-stimmen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.an-stimmen { margin-top: 2.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .an-stimme { margin: 0; display: flex; flex-direction: column; justify-content: space-between; }
 .an-stimme blockquote { margin: 0 0 1rem; font-family: 'EB Garamond', Georgia, serif; font-size: 1.25rem; line-height: 1.5; font-style: italic; color: var(--text); }
 .an-stimme figcaption { font-size: 0.85rem; letter-spacing: 0.08em; color: var(--gold, #c8a962); }
 @media (max-width: 760px) { .an-stimmen { grid-template-columns: 1fr; } }
+.an-stimme.bk-card { background: var(--cream); border-color: rgba(200,169,98,0.45); }
+.an-stimme blockquote { color: #1a2a3a; }
+.an-stimme figcaption { color: #8a6d2f; }

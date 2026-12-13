@@ -1606,6 +1606,7 @@ a { color: inherit; text-decoration: none; }
   color: rgba(13,30,53,0.78);
   margin-bottom: 1.6rem;
 }
+.buch-promo-anatot { background: #e6dcc6; }  /* nicht cream: darunter folgt .intro (cream) */
 .buch-promo-cta {
   margin: 0;
 }
@@ -1653,7 +1654,7 @@ a { color: inherit; text-decoration: none; }
 /* Cream, weil die Kronengrafik dunklen Grund hat */
 /* ============================================= */
 .kurs-promo {
-  background: var(--navy-light);
+  background: var(--navy);  /* nicht navy-light: darüber steht .themen-promo (navy-light) */
   padding: 4.5rem 1.5rem;
   border-top: 1px solid rgba(200,169,98,0.18);
   border-bottom: 1px solid rgba(200,169,98,0.18);
