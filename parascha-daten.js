@@ -228,6 +228,7 @@
   // Band dazu, gehört er NUR hier hinein, sonst driften die Seiten auseinander.
   const BUECHER = {
     'Genesis':     { band: 'I',  name: 'Bereschit', sub: 'Im Anfang',  anzahl: 'zwölf', slug: 'bereschit' },
+    'Exodus':      { band: 'II', name: 'Schemot',  sub: 'Namen',        anzahl: 'elf',  slug: 'schemot'  },
     'Numbers':     { band: 'IV', name: 'Bamidbar', sub: 'In der Wüste', anzahl: 'zehn', slug: 'bamidbar' },
     'Deuteronomy': { band: 'V',  name: 'Devarim',  sub: 'Worte',        anzahl: 'elf',  slug: 'devarim'  }
   };
