@@ -45,6 +45,23 @@
   "workExample": [
     {
       "@type": "Book",
+      "bookFormat": "https://schema.org/Paperback",
+      "isbn": "979-8-15043-285-7",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://link.amazon/B0g9Hw1PI"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "16.95",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "Book",
       "bookFormat": "https://schema.org/EBook",
       "offers": {
         "@type": "Offer",
@@ -215,7 +232,7 @@
           <p class="bk-buy-format">Paperback · 6 × 9 Zoll · Cremepapier · matt</p>
           <p class="bk-buy-desc">Das klassische Lese-Buch. Leichter als das Hardcover, perfekt für unterwegs, fürs Bett, für die Tasche. Das, was die meisten haben wollen.</p>
           <p class="bk-buy-price">16,95 €</p>
-          <span class="bk-btn bk-btn-bald bk-btn-block">Erscheint in Kürze</span>
+          <a href="https://link.amazon/B0g9Hw1PI" class="bk-btn bk-btn-primary bk-btn-block" rel="noopener" target="_blank">Bei Amazon kaufen</a>
         </div>
 
         <div class="bk-buy-card bk-buy-featured">
@@ -237,7 +254,7 @@
 
       </div>
 
-      <p class="bk-buy-footnote">Softcover und Hardcover erscheinen in Kürze bei Amazon.</p>
+      <p class="bk-buy-footnote">Das Hardcover erscheint in Kürze bei Amazon.</p>
     </div>
   </section>
 
