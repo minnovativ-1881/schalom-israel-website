@@ -403,7 +403,7 @@ function kapitelSeiteHtml(buch, kapNr) {
 
   const titelRoh = `Or Tora – ${buch.buchDe} Kapitel ${kapNr} – Schalom Israel`;
   const titel = esc(titelRoh);
-  const beschreibungRoh = `${buch.buch}, Kapitel ${kapNr} zweisprachig lesen: Deutsch und Hebräisch Wort für Wort. ${paraschotSatz(paraschotImKapitel(kap))} Eigene Übersetzung aus dem Hebräischen, Schalom Israel.`;
+  const beschreibungRoh = `${buch.buch}, Kapitel ${kapNr} zweisprachig lesen: Deutsch und Hebräisch Wort für Wort. ${paraschotSatz(paraschotImKapitel(kap))} Or Tora von Schalom Israel.`;
   const beschreibung = esc(beschreibungRoh);
   const canonical = `https://www.schalomisrael.de/tora/${esc(buch.buchSlug)}/${kapNr}/`;
   const ogImage = ogImagePfad(buch);
@@ -527,7 +527,7 @@ function buchBlaetternHtml(buchSlug) {
 // Buch-Uebersicht: alle vorhandenen Kapitel, nach Paraschah gruppiert.
 function buchUebersichtHtml(buch) {
   const titel = `Or Tora – ${esc(buch.buchDe)} (${esc(buch.buch)}) – Die Tora online lesen – Schalom Israel`;
-  const beschreibungRoh = `${buch.buchDe} (${buch.buch}) online lesen: alle Kapitel zweisprachig, Deutsch und Hebräisch Wort für Wort. Eigene Übersetzung aus dem Hebräischen, Schalom Israel.`;
+  const beschreibungRoh = `${buch.buchDe} (${buch.buch}) online lesen: alle Kapitel zweisprachig, Deutsch und Hebräisch Wort für Wort. Or Tora von Schalom Israel.`;
   const beschreibung = esc(beschreibungRoh);
   const canonical = `https://www.schalomisrael.de/tora/${esc(buch.buchSlug)}/`;
   const ogImage = ogImagePfad(buch);
